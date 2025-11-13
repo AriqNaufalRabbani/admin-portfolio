@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ariqn/OneDrive/Documents/Project/portfolio-crud/app/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation';\nexport default function Home() {\n  redirect('/certificates');\n}\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AACe,SAAS;IACtB,IAAA,iMAAQ,EAAC;AACX","debugId":null}}]
+}

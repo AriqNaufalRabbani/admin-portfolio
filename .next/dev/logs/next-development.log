@@ -1,0 +1,90 @@
+[00:00:02.336] Server  LOG      ✓ Ready in 1718ms
+[00:00:05.393] Server  LOG      ○ Compiling /certificates/new ...
+[00:00:06.672] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/certifica..." notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="inter_5972bc34-module__OU16Qa__className bg-base-200 min-h-screen"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:05:41.994] Browser ERROR   {"message":"Bucket not found","name":"StorageApiError","status":400,"statusCode":"404"}
+[00:09:04.563] Server  LOG      ✓ Compiled in 101ms
+[00:10:23.419] Browser ERROR   {"message":"new row violates row-level security policy","name":"StorageApiError","status":400,"statusCode":"403"}
+[00:14:45.209] Browser ERROR   {"message":"new row violates row-level security policy","name":"StorageApiError","status":400,"statusCode":"403"}
+[00:42:27.140] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:42:27.385] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:42:33.198] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:42:33.449] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:43:04.780] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[00:43:05.119] Server  WARN    Error: Route "/certificates/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[01:42:09.510] Server  LOG      ✓ Compiled in 197ms
+[01:45:56.482] Server  LOG      ✓ Compiled in 148ms
+[01:58:59.355] Server  LOG      ✓ Compiled in 120ms
+[01:59:16.323] Server  LOG      ✓ Compiled in 60ms
+[01:59:20.627] Server  LOG      ✓ Compiled in 57ms
+[02:00:36.556] Server  LOG      ✓ Compiled in 37ms
+[02:00:43.580] Server  LOG      ✓ Compiled in 43ms
+[02:04:54.317] Server  LOG      ✓ Compiled in 75ms
+[02:05:07.447] Server  LOG      ✓ Compiled in 52ms
+[02:05:23.384] Server  LOG      ✓ Compiled in 303ms
+[02:15:52.392] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:16:29.707] Server  WARN    Error: Route "/projects/[id]/delete" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:17:41.777] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:19:58.974] Server  LOG     [{...},{...},{...}]
+[02:20:12.108] Server  LOG      ✓ Compiled in 66ms
+[02:21:07.589] Server  WARN    Error: Route "/projects/[id]/delete" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:23:01.140] Server  WARN    Error: Route "/projects/[id]" used `params.id`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[02:24:09.023] Browser ERROR   ./app/projects/[id]/page.tsx:4:87
+Parsing ecmascript source code failed
+  2 | import { supabase } from '@/lib/supabaseClient';
+  3 |
+> 4 | export default async function EditProject({ params }: { params: Promise<{ id: string }) {
+    |                                                                                       ^
+  5 |   const { id } = await params; // ✅ Unwrap promise
+  6 |   const { data, error } = await supabase
+  7 |     .from('projects')
+
+Expected ',', got ')'
+[02:24:22.548] Browser ERROR   ./app/projects/[id]/page.tsx:4:89
+Parsing ecmascript source code failed
+  2 | import { supabase } from '@/lib/supabaseClient';
+  3 |
+> 4 | export default async function EditProject({ params }: { params: Promise<{ id: string }> ) {
+    |                                                                                         ^
+  5 |   const { id } = await params; // ✅ Unwrap promise
+  6 |   const { data, error } = await supabase
+  7 |     .from('projects')
+
+Expected ';', got ')'
+[02:24:28.530] Server  LOG      ✓ Compiled in 82ms
+[02:25:33.897] Server  LOG      ✓ Compiled in 64ms
+[02:27:04.159] Server  LOG      ✓ Compiled in 98ms
